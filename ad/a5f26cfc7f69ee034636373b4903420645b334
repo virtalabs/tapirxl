@@ -1,0 +1,19 @@
+.gitignore
+  s_a4f87fa751750f::t_afabd4fa1616d9 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "ada5f26cfc7f69ee034636373b4903420645b334",
+  "prompts": {},
+  "sessions": {
+    "s_a4f87fa751750f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ce02e37-819e-4581-be25-001dc31a6279",
+        "model": "claude-opus-5"
+      },
+      "human_author": "fuzz <gordon@fuzzeverything.com>"
+    }
+  }
+}
