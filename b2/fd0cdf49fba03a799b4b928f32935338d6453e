@@ -1,0 +1,21 @@
+src/tapirxl/parser/extractors/ws_discovery.py
+  s_d3dbf3d1cdb3b4::t_78ee4e81e1b77c 9,11
+tests/unit/test_core.py
+  s_d3dbf3d1cdb3b4::t_78ee4e81e1b77c 324-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b2fd0cdf49fba03a799b4b928f32935338d6453e",
+  "prompts": {},
+  "sessions": {
+    "s_d3dbf3d1cdb3b4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "760ad6e1-88ee-4037-bb44-7450cc933ee9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "fuzz <gordon@fuzzeverything.com>"
+    }
+  }
+}
