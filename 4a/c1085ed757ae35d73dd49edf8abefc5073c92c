@@ -1,0 +1,56 @@
+tests/unit/test_dhcp_relay_scenario.py
+  s_f92af82d26e49b::t_9a20acf3db4f62 1-7,10-20,28-75,76-80,81-86,87-93,125-127,128-130
+  s_f92af82d26e49b::t_ba19a4de76fbcf 21,27,94-124
+  s_f92af82d26e49b::t_d4dc5ed841e66a 8-9,22-26,131-193
+tests/fixtures/build_dhcp_relay_scenario.py
+  s_f92af82d26e49b::t_7fcfb9114b9651 1-128
+  s_f92af82d26e49b::t_d19e9d9a4b77a3 129-130
+docs/issues/dhcp-relay-attribution.md
+  s_f92af82d26e49b::t_774dc58ecc9154 1-2,4-88,92-98
+  s_f92af82d26e49b::t_627e53811b2499 99
+  s_f92af82d26e49b::t_f765cb993a42e3 3,89-91,100-141
+docs/issues/dhcp-client-identity.md
+  s_f92af82d26e49b::t_5c09ccca4884d5 1-2,4-72
+  s_f92af82d26e49b::t_3c6604e8ae946e 73
+  s_f92af82d26e49b::t_66f61478580b40 3,74-106
+src/tapirxl/parser/extractors/dhcp.py
+  s_f92af82d26e49b::t_c88de86f33f29d 7-9,38-57,66-68,91-92,96,99,103,160-161,162-186
+  s_f92af82d26e49b::t_559f3786a34465 26-37,121-137,156
+src/tapirxl/parser/pipeline.py
+  s_f92af82d26e49b::t_508d4f18f1448a 58
+tests/regression/golden_synthetic_philips_envelope.jsonl
+  s_f92af82d26e49b::t_ad0a3ac39928f2 5
+  s_f92af82d26e49b::t_61e91bb0ef1953 1-2,4,6-8
+src/tapirxl/parser/envelope_builder.py
+  s_f92af82d26e49b::t_93cf018c637d9f 14-16,236-239,241,243-251,356,360
+src/tapirxl/parser/serialize.py
+  s_f92af82d26e49b::t_591f2f7a6de0c1 288
+tests/unit/test_core.py
+  s_d3dbf3d1cdb3b4::t_1e322ee0a2fa6f 298-312
+src/tapirxl/parser/extractors/ws_discovery.py
+  s_d3dbf3d1cdb3b4::t_1e322ee0a2fa6f 3-4,9-15,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4ac1085ed757ae35d73dd49edf8abefc5073c92c",
+  "prompts": {},
+  "sessions": {
+    "s_d3dbf3d1cdb3b4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "760ad6e1-88ee-4037-bb44-7450cc933ee9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "fuzz <gordon@fuzzeverything.com>"
+    },
+    "s_f92af82d26e49b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0041f0bf-4021-49c2-8ea6-d106d77454b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "fuzz <gordon@fuzzeverything.com>"
+    }
+  }
+}
