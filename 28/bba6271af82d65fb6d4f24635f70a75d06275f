@@ -1,0 +1,19 @@
+.github/workflows/ci.yml
+  s_d3dbf3d1cdb3b4::t_652a7f9f2328ed 19-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "28bba6271af82d65fb6d4f24635f70a75d06275f",
+  "prompts": {},
+  "sessions": {
+    "s_d3dbf3d1cdb3b4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "760ad6e1-88ee-4037-bb44-7450cc933ee9",
+        "model": "unknown"
+      },
+      "human_author": "fuzz <gordon@fuzzeverything.com>"
+    }
+  }
+}
