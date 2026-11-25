@@ -1,0 +1,23 @@
+tests/fixtures/build_mdns_txt_before_a.py
+  s_a9629cda98b23f::t_c7b9f7a49cf130 1-53
+tests/unit/test_mdns_txt_before_a.py
+  s_a9629cda98b23f::t_54bbb71da8fa97 1-37
+docs/issues/mdns-hostname-from-txt-resp-name.md
+  s_a9629cda98b23f::t_389366adf65848 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9bc0095e0849d8dfde3de51eb9fd73b9d681ffce",
+  "prompts": {},
+  "sessions": {
+    "s_a9629cda98b23f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bfd8b9a3-0d26-46e0-be41-fd55243a545f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "fuzz <gordon@fuzzeverything.com>"
+    }
+  }
+}
