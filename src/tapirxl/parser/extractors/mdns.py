@@ -25,7 +25,7 @@ def _a_record_owner(layer) -> str | None:
     dns_resp_name attribute is the *first* answer's name (e.g. the
     _services._dns-sd._udp.local enumeration PTR), not the A record's owner.
     """
-    names: list[tuple[int, str]] = []
+    names: list[tuple[int | None, str]] = []
     for field in _layer_fields(layer, "dns_resp_name"):
         try:
             val = field.get_default_value()
