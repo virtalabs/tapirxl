@@ -25,13 +25,17 @@ def _parse(*args: str) -> list[dict]:
     return [json.loads(line) for line in result.output.splitlines() if line.startswith("{")]
 
 
-@pytest.mark.xfail(strict=True, reason="TXT resp_name wins first-write; see docs/issues")
+@pytest.mark.xfail(
+    strict=True, raises=AssertionError, reason="TXT resp_name wins first-write; see docs/issues"
+)
 def test_envelope_mdns_hostname_is_the_a_record_owner() -> None:
     env = next(e for e in _parse() if e["host_id"] == PRINTER_MAC)
     assert env["pipeline_1"]["mdns"]["hostname"] == "NPI300050.local"
 
 
-@pytest.mark.xfail(strict=True, reason="TXT resp_name wins first-write; see docs/issues")
+@pytest.mark.xfail(
+    strict=True, raises=AssertionError, reason="TXT resp_name wins first-write; see docs/issues"
+)
 def test_inventory_hostname_is_the_a_record_owner() -> None:
     rec = next(r for r in _parse("--json") if r["mac_address"].lower() == PRINTER_MAC)
     assert rec["hostname"] == "NPI300050.local"
