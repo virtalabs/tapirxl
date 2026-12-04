@@ -44,14 +44,19 @@ first answer name), but before #40 mDNS never fired on real captures.
 
 ## Impact
 
-- `mdns_hostname` is the last fallback in `core/inventory_record._derive_hostname`.
-  For mDNS-only hosts (printers, Chromecasts, many embedded devices) it **is**
-  the hostname delivered to BlueFlow.
-- The wrong value is the first answer name in the host's first TXT frame.
-  Hosts whose service frames open with the DNS-SD enumeration PTR (the usual
-  DNS-SD announcement layout) all get `_services._dns-sd._udp.local`, so they
-  collide on hostname downstream; hosts whose frames open with a service PTR
-  get that service type (e.g. `_ipp._tcp.local`) instead, still not a hostname.
+All of the below apply only when a host's first TXT frame precedes its first
+A record; if an A record merges first, `mdns_hostname` is correct.
+
+- **Wrong value.** `mdns_hostname` becomes the first answer name in that TXT
+  frame. Frames that open with the DNS-SD enumeration PTR (the usual
+  announcement layout) give `_services._dns-sd._udp.local`; frames that open
+  with a service PTR give that service type (e.g. `_ipp._tcp.local`). Neither
+  is a hostname.
+- **Reaches BlueFlow only without a better name.** `mdns_hostname` is the last
+  fallback in `core/inventory_record._derive_hostname`, after DHCP option 12,
+  LLMNR and SMB/NTLMSSP names. Hosts with none of those (printers, Chromecasts,
+  many embedded devices) send the wrong value as `InventoryRecord.hostname`,
+  and those sharing the enumeration-PTR layout collide on the same string.
 - `triage.py` C4 (`DOMAIN_HOSTNAME_MISMATCH`) compares the first label of
   `mdns_hostname` with `llmnr_hostname`. `_services` never matches, so a host
   that also speaks LLMNR gets a spurious C4 and routes to `AMBIGUOUS`.
